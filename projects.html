@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Jeevana Laxmi</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 10%;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Heading */
+
+.heading{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.heading h1{
+    font-size:50px;
+    color:#38bdf8;
+}
+
+.heading p{
+    margin-top:10px;
+    color:#cbd5e1;
+}
+
+/* Projects */
+
+.projects-container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    padding-bottom:50px;
+}
+
+.project-card{
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+    backdrop-filter:blur(10px);
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(56,189,248,0.6);
+}
+
+.project-image{
+    height:200px;
+    background:#38bdf8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:60px;
+}
+
+.project-content{
+    padding:25px;
+}
+
+.project-content h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.project-content p{
+    line-height:1.7;
+    color:#d1d5db;
+}
+
+.tech{
+    margin-top:15px;
+}
+
+.tech span{
+    display:inline-block;
+    background:#0ea5e9;
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+    margin:5px;
+    font-size:14px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    background:#38bdf8;
+    color:black;
+    padding:10px 20px;
+    border-radius:25px;
+    font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.heading h1{
+    font-size:40px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">JL</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="heading">
+    <h1>My Projects</h1>
+    <p>Some of the projects I have built during my learning journey.</p>
+</section>
+
+<section class="projects-container">
+
+    <div class="project-card">
+        <div class="project-image">🏥</div>
+
+        <div class="project-content">
+            <h2>Doctor Appointment System</h2>
+
+            <p>
+                Developed a healthcare management system that allows
+                patients to book appointments, view doctor details,
+                and manage records efficiently.
+            </p>
+
+            <div class="tech">
+                <span>Python</span>
+                <span>File Handling</span>
+                <span>OOP</span>
+            </div>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-image">🎓</div>
+
+        <div class="project-content">
+            <h2>Student Management System</h2>
+
+            <p>
+                A system designed to store student information,
+                manage attendance, and generate academic reports.
+            </p>
+
+            <div class="tech">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>Database</span>
+            </div>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-image">💻</div>
+
+        <div class="project-content">
+            <h2>Portfolio Website</h2>
+
+            <p>
+                Designed and developed a responsive personal portfolio
+                website showcasing skills, projects, and achievements.
+            </p>
+
+            <div class="tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Responsive Design</span>
+            </div>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-image">🌦️</div>
+
+        <div class="project-content">
+            <h2>Weather Application</h2>
+
+            <p>
+                A weather forecasting application that displays
+                real-time weather information and forecasts.
+            </p>
+
+            <div class="tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>API</span>
+            </div>
+
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Jeevana Laxmi | Projects Portfolio</p>
+</footer>
+
+</body>
+</html>

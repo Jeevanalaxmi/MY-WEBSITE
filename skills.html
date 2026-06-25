@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills Section</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    padding:50px;
+}
+
+.skills{
+    text-align:center;
+}
+
+.skills h1{
+    font-size:45px;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+.skill-card h2{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.skill-card p{
+    color:#cbd5e1;
+}
+</style>
+</head>
+
+<body>
+
+<section class="skills">
+    <h1>My Skills</h1>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h2>Python</h2>
+            <p>OOP, File Handling, Projects, Problem Solving</p>
+        </div>
+
+
+        <div class="skill-card">
+            <h2>HTML & CSS</h2>
+            <p>Responsive Websites and UI Design</p>
+        </div>
+
+        <div class="skill-card">
+            <h2>SQL</h2>
+            <p>Database Design, Queries, Joins</p>
+        </div>
+
+        <div class="skill-card">
+            <h2>DSA</h2>
+            <p>Arrays, Linked Lists, Stacks, Queues</p>
+        </div>
+
+        <div class="skill-card">
+            <h2>Git & GitHub</h2>
+            <p>Version Control and Collaboration</p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

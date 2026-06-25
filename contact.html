@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Jeevana Laxmi</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    color:white;
+    min-height:100vh;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 10%;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Contact Section */
+
+.contact{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:80vh;
+    padding:20px;
+}
+
+.contact-box{
+    width:100%;
+    max-width:700px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(56,189,248,0.3);
+}
+
+.contact-box h1{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.contact-box p{
+    text-align:center;
+    color:#cbd5e1;
+    margin-bottom:30px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.input-group textarea{
+    resize:none;
+}
+
+.btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.02);
+}
+
+/* Contact Info */
+
+.info{
+    margin-top:30px;
+    text-align:center;
+    line-height:2;
+    color:#d1d5db;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.contact-box{
+    padding:25px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">JL</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="contact">
+
+    <div class="contact-box">
+
+        <h1>Contact Me</h1>
+
+        <p>
+            Feel free to connect with me for opportunities,
+            collaborations, or project discussions.
+        </p>
+
+        <form>
+
+            <div class="input-group">
+                <input type="text" placeholder="Enter Your Name" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" placeholder="Enter Your Email" required>
+            </div>
+
+            <div class="input-group">
+                <textarea rows="6" placeholder="Enter Your Message" required></textarea>
+            </div>
+
+            <button class="btn">Send Message</button>
+
+        </form>
+
+        <div class="info">
+            <p>📧 yourmail@gmail.com</p>
+            <p>📱 +91 XXXXXXXXXX</p>
+            <p>📍 Andhra Pradesh, India</p>
+            <p>💻 GitHub | LinkedIn</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Jeevana Laxmi | Contact Page</p>
+</footer>
+
+</body>
+</html>
